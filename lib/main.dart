@@ -20,7 +20,7 @@ class MyApp extends StatelessWidget {
          colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
       //home: HomePage(),
-      initialRoute: AppRoutes.home_page,
+      initialRoute: AppRoutes.splash_page,
       routes: AppRoutes.mRoutes
     );
   }

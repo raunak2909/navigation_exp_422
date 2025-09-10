@@ -60,7 +60,10 @@ class HomePage extends StatelessWidget {
           return InkWell(
             onTap: (){
               ///Navigator.push(context, MaterialPageRoute(builder: (context) => DetailPage(selectedUrl: mWallpaperUrl[index],),));
-              Navigator.pushNamed(context, AppRoutes.detail_page, arguments: mWallpaperUrl[index]);
+              Navigator.pushNamed(
+                  context,
+                  AppRoutes.detail_page,
+                  arguments: mWallpaperUrl[index]);
             },
             child: Card(
               child: Container(

@@ -4,11 +4,17 @@ import 'package:flutter/material.dart';
 class DetailPage extends StatelessWidget{
   String selectedUrl = "";
 
+
+
   @override
   Widget build(BuildContext context) {
 
-    selectedUrl = ModalRoute.of(context)!.settings.arguments as String;
-
+    //if(ModalRoute.of(context)!=null) {
+      selectedUrl = ModalRoute
+          .of(context)!
+          .settings
+          .arguments as String;
+    //}
     return Scaffold(
       body: Stack(
         children: [
